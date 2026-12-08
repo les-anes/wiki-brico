@@ -8,8 +8,10 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-primary text-primary-foreground hover:opacity-90",
-        outline: "border border-input bg-background hover:bg-stone-100",
+        default:
+          "bg-primary text-primary-foreground hover:bg-[hsl(var(--primary-hover))]",
+        outline:
+          "border border-input bg-background hover:border-[hsl(var(--primary))] hover:text-primary",
         ghost: "hover:bg-stone-100",
       },
       size: { default: "h-11 px-5 py-2", sm: "h-9 px-3", icon: "h-10 w-10" },

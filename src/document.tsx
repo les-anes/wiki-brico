@@ -134,7 +134,7 @@ export function Document({
             fetchPriority="high"
           />
         )}
-        <meta name="theme-color" content="#f8f7f3" />
+        <meta name="theme-color" content="#ffffff" />
         <title>{meta.title}</title>
         <meta name="description" content={meta.description} />
         <link rel="canonical" href={meta.canonical} />

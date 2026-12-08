@@ -145,8 +145,24 @@ export default function App({
       <header className="site-header">
         <div className="header-inner container">
           <a className="logo" href="/" aria-label="WikiBrico, accueil">
-            <span className="logo-icon">
-              <House size={21} />
+            <span className="logo-icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 64 64"
+                width="34"
+                height="34"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  d="M16 23 24 45 32 29 40 45 48 23"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="6.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+                <circle cx="55" cy="51" r="4" fill="currentColor" />
+              </svg>
             </span>
             Wiki<span>Brico</span>
             <span className="logo-dot">.</span>
