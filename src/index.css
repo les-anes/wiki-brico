@@ -90,11 +90,15 @@ a {
   text-decoration: none;
 }
 button:focus-visible,
-a:focus-visible,
+a:focus-visible {
+  outline: 2px solid #c04630;
+  outline-offset: 4px;
+}
+/* Champs de formulaire : l’anneau reste collé à la bordure, sans gouttière. */
 input:focus-visible,
 select:focus-visible {
   outline: 2px solid #c04630;
-  outline-offset: 4px;
+  outline-offset: 0;
 }
 h1,
 h2,
