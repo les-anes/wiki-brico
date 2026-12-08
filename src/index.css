@@ -85,6 +85,36 @@ a {
 button {
   cursor: pointer;
 }
+/* Flèche dessinée par le site : apparence native supprimée pour maîtriser
+   la réserve à droite, identique sur Chrome, Firefox et Safari. */
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-color: #fff;
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='%236b6b6b'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='m6%209%206%206%206-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 13px center;
+  background-size: 15px 15px;
+  border: 1px solid #dededb;
+  border-radius: 10px;
+  padding: 10px 40px 10px 14px;
+  color: #1f1f1f;
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.4;
+  max-width: 100%;
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+select:hover {
+  border-color: #c9c9c5;
+}
+select:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
 a {
   color: inherit;
   text-decoration: none;
@@ -550,12 +580,9 @@ img {
   align-items: center;
 }
 .difficulty-filter select {
-  background: transparent;
-  border: 1px solid #e6e6e3;
-  border-radius: 6px;
-  padding: 9px;
-  font-size: 10px;
-  color: #4d4d4d;
+  padding: 9px 38px 9px 13px;
+  font-size: 12px;
+  color: #1f1f1f;
 }
 .tutorial-grid {
   display: grid;
@@ -1920,10 +1947,13 @@ main[tabindex="-1"]:focus {
   padding: 11px 13px;
   border: 1px solid #dededb;
   border-radius: 8px;
-  background: #fff;
+  background-color: #fff;
   color: #1f1f1f;
   font: inherit;
   font-size: 14px;
+}
+.calculator-field select {
+  padding-right: 38px;
 }
 .field-help {
   margin-top: 7px;
